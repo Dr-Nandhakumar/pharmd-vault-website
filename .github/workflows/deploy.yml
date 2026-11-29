@@ -42,6 +42,14 @@ jobs:
           npm run build
       - name: Add atlas to website output
         run: cp -R atlas/dist build/web/atlas
+      - name: Build Neuro Rush web game
+        working-directory: neuro-rush
+        run: |
+          flutter pub get
+          flutter test
+          flutter build web --release --base-href /neuro-rush/
+      - name: Add Neuro Rush to website
+        run: cp -R neuro-rush/build/web build/web/neuro-rush
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload website

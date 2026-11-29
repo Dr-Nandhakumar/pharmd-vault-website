@@ -1,0 +1,21 @@
+name: neuro_rush
+description: A fast offline arcade of focus, memory, logic and reflexes.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.5.3
+  audioplayers: ^6.5.1
+  # Stable channel implementation without an additional native JNI library.
+  path_provider_android: 2.2.22
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/

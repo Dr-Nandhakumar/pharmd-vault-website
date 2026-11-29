@@ -17,6 +17,7 @@ import 'widgets/anatomy_atlas_card.dart';
 import 'widgets/hap_course_card.dart';
 import 'widgets/slides_studio_card.dart';
 import 'widgets/research_escape_card.dart';
+import 'widgets/neuro_rush_card.dart';
 import 'widgets/animation_studio_card.dart';
 import 'widgets/knowledge_galaxy_card.dart';
 
@@ -43,6 +44,7 @@ class PublicationsPage extends StatelessWidget {
             // Interactive educational tool
             AnatomyAtlasCard(),
             SlidesStudioCard(),
+            NeuroRushCard(),
             ResearchEscapeCard(),
             AnimationStudioCard(),
             KnowledgeGalaxyCard(),
