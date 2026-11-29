@@ -48,6 +48,16 @@ jobs:
           flutter pub get
           flutter test
           flutter build web --release --base-href /neuro-rush/
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          root = Path('build/web')
+          main = root / 'main.dart.js'
+          name = 'main.' + hashlib.sha256(main.read_bytes()).hexdigest()[:16] + '.dart.js'
+          main.rename(root / name)
+          bootstrap = root / 'flutter_bootstrap.js'
+          bootstrap.write_text(bootstrap.read_text().replace('main.dart.js', name))
+          PY
       - name: Add Neuro Rush to website
         run: cp -R neuro-rush/build/web build/web/neuro-rush
       - name: Configure Pages
