@@ -1,3 +1,4 @@
+import '../publications/widgets/neuro_rush_card.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/constants/app_colors.dart';
@@ -24,6 +25,7 @@ class HomePage extends StatelessWidget {
         child: Column(
           children: const [
             HeroSection(),
+            NeuroRushCard(),
 
             AboutSection(),
 

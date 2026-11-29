@@ -1,3 +1,4 @@
+import '../../../core/utils/app_actions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import '../../../core/constants/app_colors.dart';
@@ -50,6 +51,12 @@ class _LatestNewsState extends State<LatestNews> {
           ),
         ),
         actions: [
+          if (news.slug == 'neuro-rush-launch')
+            FilledButton.icon(
+              onPressed: () => AppActions.openUrl(context, 'https://pharmdvault.org/neuro-rush/'),
+              icon: const Icon(Icons.sports_esports),
+              label: const Text('Play Neuro Rush'),
+            ),
           TextButton.icon(
             onPressed: () async {
               await Clipboard.setData(ClipboardData(text: news.link));
@@ -81,6 +88,14 @@ class _LatestNewsState extends State<LatestNews> {
   }
 
   static const _news = [
+    _NewsItem(
+      slug: 'neuro-rush-launch',
+      title: 'Meet Neuro Rush: Think Before Time Dies',
+      category: 'New Game',
+      date: '29 November 2026',
+      description: 'Neuro Rush is now on Pharm.D Vault. Play eight quick challenges in memory, focus, logic and reflexes, explore practice mode, chase your personal best and download a score card. Free to play in your browser with no account required. Records stay in this browser. For recreation; scores are not medical or validated cognitive assessments.',
+      icon: Icons.sports_esports,
+    ),
     _NewsItem(
       slug: 'happy-diwali-2026',
       title: 'Happy Diwali from Pharm.D Vault Organization',
@@ -271,6 +286,12 @@ class _NewsCard extends StatelessWidget {
           ),
         ),
         actions: [
+          if (news.slug == 'neuro-rush-launch')
+            FilledButton.icon(
+              onPressed: () => AppActions.openUrl(context, 'https://pharmdvault.org/neuro-rush/'),
+              icon: const Icon(Icons.sports_esports),
+              label: const Text('Play Neuro Rush'),
+            ),
           TextButton.icon(
             onPressed: () => _copyLink(dialogContext),
             icon: const Icon(Icons.link),

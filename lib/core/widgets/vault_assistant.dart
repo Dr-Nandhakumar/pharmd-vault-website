@@ -115,6 +115,7 @@ class _VaultAssistantState extends State<VaultAssistant> {
                             spacing: 6,
                             runSpacing: 6,
                             children: [
+                              _reply('Neuro Rush', 'Play eight fast challenges in memory, focus, logic and reflexes. Free, no login required. Scores describe gameplay, not medical assessments. Tap Play Neuro Rush below.'),
                               _reply(
                                 'Is anatomy free?',
                                 'Yes! The 102-topic anatomy learning course is free, with no login or payment required. Use Open anatomy course below.',
@@ -138,6 +139,7 @@ class _VaultAssistantState extends State<VaultAssistant> {
                             ],
                           ),
                           const Divider(height: 26),
+                          _link('Play Neuro Rush', 'https://pharmdvault.org/neuro-rush/'),
                           _link(
                             'Open anatomy course',
                             'https://pharmdvault.org/hap/',
