@@ -298,14 +298,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
             MaterialPageRoute<void>(builder: (_) => const PrivacyScreen()),
           ),
         ),
-        ListTile(
-          title: const Text('About'),
-          trailing: const Icon(Icons.chevron_right),
-          onTap: () => Navigator.push(
-            context,
-            MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
-          ),
-        ),
         const SizedBox(height: 30),
         OutlinedButton(
           onPressed: () async {
@@ -354,37 +346,3 @@ class PrivacyScreen extends StatelessWidget {
     ),
   );
 }
-
-class AboutScreen extends StatelessWidget {
-  const AboutScreen({super.key});
-  @override
-  Widget build(BuildContext context) => PageShell(
-    title: 'About Neuro Rush',
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        const Icon(Icons.bolt_rounded, size: 70, color: cyan),
-        const SizedBox(height: 20),
-        Text(
-          'Think Before Time Dies.',
-          style: Theme.of(context).textTheme.headlineMedium,
-        ),
-        const SizedBox(height: 20),
-        const Text(
-          'Eight short challenges. Five intensity stages. A fresh sequence every run.\n\nMade for quick offline play, with original procedural sound and neural visuals. No ads. No account.\n\nVersion 1.0.0 (1)\nPharmD Vault',
-        ),
-        const SizedBox(height: 24),
-        TextButton(
-          onPressed: () => showLicensePage(
-            context: context,
-            applicationName: 'Neuro Rush',
-            applicationVersion: '1.0.0',
-          ),
-          child: const Text('Open-source licenses'),
-        ),
-      ],
-    ),
-  );
-}
-
-

@@ -213,10 +213,6 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                       child: const Text('Settings'),
                     ),
-                    TextButton(
-                      onPressed: () => _open(const AboutScreen()),
-                      child: const Text('About'),
-                    ),
                   ],
                 ),
                 const Center(
