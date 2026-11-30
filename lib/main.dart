@@ -23,8 +23,14 @@ class PharmDVaultWebsite extends StatelessWidget {
 
       initialRoute: AppRoutes.home,
 
-      routes: AppRoutes.routes,
-      builder: (context, child) => VaultAssistant(child: child!),
+      // Keep Buddy below Navigator's Overlay so tooltips can render safely.
+      routes: AppRoutes.routes.map(
+        (name, pageBuilder) => MapEntry(
+          name,
+          (context) => VaultAssistant(child: pageBuilder(context)),
+        ),
+      ),
+
     );
   }
 }
