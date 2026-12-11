@@ -176,19 +176,6 @@ class _IndustrialPharmacyNotesCard extends StatelessWidget {
                 );
               },
             ),
-            const SizedBox(height: 20),
-            Container(
-              width: double.infinity,
-              padding: const EdgeInsets.all(16),
-              decoration: BoxDecoration(
-                color: Colors.amber.withValues(alpha: 0.10),
-                borderRadius: BorderRadius.circular(12),
-              ),
-              child: Text(
-                'Educational notes, not a peer-reviewed journal article. Independent subject-expert sign-off is not documented. Verify pharmacopoeial limits and regulatory requirements against current official sources.',
-                style: Theme.of(context).textTheme.bodyMedium,
-              ),
-            ),
           ],
         ),
       ),
