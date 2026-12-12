@@ -1,0 +1,69 @@
+/* Pharm.D Vault seasonal overlay. Change the theme in seasonal-theme.js when the celebration changes. */
+#pdv-seasonal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+#pdv-seasonal-lights {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 18px;
+  overflow: hidden;
+}
+#pdv-seasonal-lights::before {
+  content: "";
+  position: absolute;
+  left: -2%;
+  right: -2%;
+  top: -7px;
+  height: 18px;
+  border-bottom: 1px solid rgba(24, 64, 39, .36);
+  border-radius: 0 0 50% 50%;
+}
+.pdv-festive-light {
+  position: absolute;
+  top: var(--light-y);
+  left: var(--light-x);
+  width: 7px;
+  height: 9px;
+  border-radius: 50% 50% 45% 45%;
+  background: var(--light-color);
+  opacity: .78;
+  box-shadow: 0 0 7px 2px color-mix(in srgb, var(--light-color) 55%, transparent);
+  animation: pdv-light-twinkle 2.8s ease-in-out var(--light-delay) infinite alternate;
+}
+.pdv-snowflake {
+  position: absolute;
+  top: 0;
+  left: var(--flake-x);
+  color: #fafdff;
+  font-family: system-ui, sans-serif;
+  font-size: var(--flake-size);
+  line-height: 1;
+  opacity: 0;
+  text-shadow: 0 1px 3px rgba(20, 44, 35, .48), 0 0 8px rgba(255, 255, 255, .85);
+  animation: pdv-snowfall var(--flake-duration) linear var(--flake-delay) infinite;
+  will-change: transform, opacity;
+}
+@keyframes pdv-snowfall {
+  0% { transform: translate3d(0, -12vh, 0) rotate(0deg); opacity: 0; }
+  12% { opacity: var(--flake-opacity); }
+  88% { opacity: var(--flake-opacity); }
+  100% { transform: translate3d(var(--flake-wind), 112vh, 0) rotate(360deg); opacity: 0; }
+}
+@keyframes pdv-light-twinkle {
+  from { opacity: .48; filter: brightness(.85); }
+  to { opacity: 1; filter: brightness(1.25); }
+}
+@media (max-width: 600px) {
+  .pdv-festive-light { width: 5px; height: 7px; }
+  .pdv-snowflake { text-shadow: 0 1px 3px rgba(20, 44, 35, .62), 0 0 6px rgba(255, 255, 255, .9); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pdv-snowflake,
+  .pdv-festive-light { animation: none !important; }
+  .pdv-snowflake { opacity: .18; transform: none; }
+}
