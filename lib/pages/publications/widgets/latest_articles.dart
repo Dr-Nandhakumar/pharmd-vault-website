@@ -191,9 +191,13 @@ class _StudyUnitButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return FilledButton.tonalIcon(
-      onPressed: () => AppActions.openWebsiteAsset(context, unit.assetPath),
-      icon: const Icon(Icons.download_outlined),
-      label: Text(unit.title, maxLines: 2, overflow: TextOverflow.ellipsis),
+      onPressed: () => AppActions.previewWebsiteAsset(context, unit.assetPath),
+      icon: const Icon(Icons.visibility_outlined),
+      label: Text(
+        'Preview ${unit.title}',
+        maxLines: 2,
+        overflow: TextOverflow.ellipsis,
+      ),
       style: FilledButton.styleFrom(alignment: Alignment.centerLeft),
     );
   }

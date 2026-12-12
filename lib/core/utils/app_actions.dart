@@ -71,6 +71,23 @@ class AppActions {
     await openUrl(context, Uri.base.resolve(webAssetPath).toString());
   }
 
+  /// Opens a public website document in Google's embedded preview viewer.
+  static Future<void> previewWebsiteAsset(
+    BuildContext context,
+    String assetPath,
+  ) async {
+    final webAssetPath = assetPath.startsWith('assets/')
+        ? 'assets/$assetPath'
+        : assetPath;
+    final fileUrl = Uri.base.resolve(webAssetPath).toString();
+    final previewUrl = Uri.https(
+      'docs.google.com',
+      '/gview',
+      {'embedded': '1', 'url': fileUrl},
+    );
+    await openUrl(context, previewUrl.toString());
+  }
+
   static void _showMessage(BuildContext context, String message) {
     ScaffoldMessenger.of(
       context,
