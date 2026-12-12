@@ -68,12 +68,6 @@ class LatestArticles extends StatelessWidget {
                   fontWeight: FontWeight.bold,
                 ),
           ),
-          const SizedBox(height: 16),
-          Text(
-            'Browse learning resources and publication files hosted by Pharm.D Vault. Demonstration manuscripts with simulated data are clearly labeled.',
-            textAlign: TextAlign.center,
-            style: Theme.of(context).textTheme.titleMedium,
-          ),
           const SizedBox(height: 42),
           const _IndustrialPharmacyNotesCard(),
           const SizedBox(height: 28),
