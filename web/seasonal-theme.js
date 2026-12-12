@@ -39,7 +39,7 @@
         flake.textContent = j % 7 === 0 ? "✦" : "❄";
         flake.style.setProperty("--flake-x", Math.random() * 100 + "%");
         flake.style.setProperty("--flake-size", (8 + Math.random() * 10).toFixed(1) + "px");
-        flake.style.setProperty("--flake-opacity", (0.28 + Math.random() * 0.42).toFixed(2));
+        flake.style.setProperty("--flake-opacity", (0.42 + Math.random() * 0.38).toFixed(2));
         flake.style.setProperty("--flake-wind", ((Math.random() - 0.5) * 12).toFixed(1) + "vw");
         flake.style.setProperty("--flake-duration", (15 + Math.random() * 13).toFixed(1) + "s");
         flake.style.setProperty("--flake-delay", (-Math.random() * 24).toFixed(1) + "s");
