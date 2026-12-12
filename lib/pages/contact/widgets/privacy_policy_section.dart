@@ -65,7 +65,13 @@ class PrivacyPolicySection extends StatelessWidget {
                     ),
 
                     _PolicyItem(
-                      title: "6. Contact Regarding Privacy",
+                      title: "6. Advertising and Ad Preferences",
+                      content:
+                          "If AdSense is approved and enabled, Google and its advertising partners may use cookies or similar technologies to serve and measure ads and may use information from visits to this and other sites to personalize ads. Manage Google ad personalization at https://adssettings.google.com or opt out of some third-party personalized ads at https://www.aboutads.info/choices/. Where required by law, consent will be requested before storing or accessing information on your device.",
+                    ),
+
+                    _PolicyItem(
+                      title: "7. Contact Regarding Privacy",
                       content:
                           "If you have questions regarding this Privacy Policy or your personal information, please contact Pharm.D Vault Organization through the contact details provided on this page.",
                     ),

@@ -49,6 +49,10 @@ class PrivacyPage extends StatelessWidget {
                       'This website may use essential technical cookies and privacy-conscious analytics to understand site performance. You can control cookies through your browser settings.',
                     ),
                     _PolicySection(
+                      'Advertising and ad preferences',
+                      'If advertising is enabled on this site, Google AdSense and its advertising partners may use cookies or similar technologies to serve and measure ads. Google and its partners may use information from visits to this and other sites to personalize ads. Manage Google ad personalization at https://adssettings.google.com or opt out of some third-party personalized ads at https://www.aboutads.info/choices/. Where required by law, we will request consent before storing or accessing information on your device.',
+                    ),
+                    _PolicySection(
                       'External links',
                       'Our website may link to external resources. Their privacy practices are governed by their own policies.',
                     ),
