@@ -21,9 +21,8 @@ class HomePage extends StatelessWidget {
 
       endDrawer: Navbar.buildMobileDrawer(context),
 
-      body: SingleChildScrollView(
-        child: Column(
-          children: const [
+      body: ListView(
+        children: const [
             HeroSection(),
             NeuroRushCard(),
 
@@ -34,8 +33,7 @@ class HomePage extends StatelessWidget {
             StatisticsSection(),
 
             Footer(),
-          ],
-        ),
+        ],
       ),
     );
   }

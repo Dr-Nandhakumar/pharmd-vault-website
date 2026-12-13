@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><link rel="stylesheet" href="/seasonal-theme.css?v=20261212-blue1"><script src="/seasonal-theme.js?v=20261212-blue1" defer></script>
+<head><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="/seasonal-theme.css?v=20261212-blue1"><script src="/seasonal-theme.js?v=20261212-blue1" defer></script>
   <!--
     If you are serving your web app in a path other than the root, change the
     href value below to reflect the base path you are serving from.
@@ -54,10 +54,19 @@
     "telephone": "+91-9361542119"
   }
   </script>
-<link rel="stylesheet" href="/loading-styles.css">  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7475234287061071" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="/loading-styles.css">
 </head>
 <body>
   <script src="/loading-styles.js" data-pdv-mode="capsule"></script>
+  <script>
+    window.addEventListener('flutter-first-frame', () => {
+      const ads = document.createElement('script');
+      ads.async = true;
+      ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7475234287061071';
+      ads.crossOrigin = 'anonymous';
+      document.head.appendChild(ads);
+    }, { once: true });
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
