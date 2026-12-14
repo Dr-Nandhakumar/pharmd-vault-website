@@ -19,9 +19,9 @@ class AnimationStudioCard extends StatelessWidget {
                 const Text('Animation Studio',
                     style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 12),
-                const Text('Create schematic science animations with cells, molecules, particles and motion paths. Edit timing and captions, save projects on your device, and export PNG, silent WebM video or interactive HTML. Free. No login required.'),
+                const Text('Create dimensional 2.5D science animations with shaded cells, capsules, red blood cells, receptors and molecules. Add motion paths and captions, then export PNG, silent WebM video or interactive HTML. Free; no login required.'),
                 const SizedBox(height: 12),
-                const Text('Early edition. Illustrations are not anatomically precise or to scale. Video export requires a compatible browser. Download a project backup to keep your work.'),
+                const Text('Studio shading adds visual depth; these are explanatory illustrations, not actual 3D anatomical models, to-scale depictions or clinical simulations. Video export requires a compatible browser. Download a project backup to keep your work.'),
                 const SizedBox(height: 20),
                 FilledButton.icon(
                   onPressed: () => AppActions.openUrl(context,
