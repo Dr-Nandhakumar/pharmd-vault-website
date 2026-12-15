@@ -28,6 +28,10 @@ jobs:
         run: flutter pub get
       - name: Build website with bundled documents
         run: flutter build web --release --base-href /
+      - name: Publish AdSense ads.txt at site root
+        run: |
+          install -D web/ads.txt build/web/ads.txt
+          cmp web/ads.txt build/web/ads.txt
       - name: Set up Node for the anatomy atlas
         uses: actions/setup-node@v4
         with:
