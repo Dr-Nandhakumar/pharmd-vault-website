@@ -94,3 +94,4 @@ class AppActions {
     ).showSnackBar(SnackBar(content: Text(message)));
   }
 }
+

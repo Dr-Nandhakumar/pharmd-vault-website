@@ -88,20 +88,44 @@ class _IndustrialPharmacyNotesCard extends StatelessWidget {
 
   static const _units = [
     _StudyUnit(
-      'IP I · Unit I: Preformulation',
+      'IP I · Unit I: Preformulation (Word notes)',
       'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_I_Unit_I_Preformulation.docx',
     ),
     _StudyUnit(
-      'IP I · Unit II: Tablets and Liquid Orals',
+      'IP I · Unit I: Preformulation (Slides)',
+      'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_I_Unit_I_Preformulation_Presentation.pptx',
+    ),
+    _StudyUnit(
+      'IP I · Unit II: Tablets and Liquid Orals (Word notes)',
       'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_I_Unit_II_Tablets_Liquid_Orals.docx',
     ),
     _StudyUnit(
-      'IP II · Unit I: Pilot Plant Scale-Up',
+      'IP I · Unit II: Tablets and Liquid Orals (Slides)',
+      'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_I_Unit_II_Tablets_Liquid_Orals_Presentation.pptx',
+    ),
+    _StudyUnit(
+      'IP I · Unit III: Capsules (Word notes)',
+      'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_I_Unit_III_Capsules_Notes.docx',
+    ),
+    _StudyUnit(
+      'IP I · Unit III: Capsules (Slides)',
+      'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_I_Unit_III_Capsules_Presentation.pptx',
+    ),
+    _StudyUnit(
+      'IP II · Unit I: Pilot Plant Scale-Up (Word notes)',
       'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_II_Unit_I_Pilot_Plant_Scale_Up.docx',
     ),
     _StudyUnit(
-      'IP II · Unit II: Technology Transfer',
+      'IP II · Unit I: Pilot Plant Scale-Up (Slides)',
+      'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_II_Unit_I_Pilot_Plant_Scale_Up_Presentation.pptx',
+    ),
+    _StudyUnit(
+      'IP II · Unit II: Technology Transfer (Word notes)',
       'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_II_Unit_II_Technology_Transfer.docx',
+    ),
+    _StudyUnit(
+      'IP II · Unit II: Technology Transfer (Slides)',
+      'assets/documents/publications/industrial-pharmacy/Industrial_Pharmacy_II_Unit_II_Technology_Transfer_Presentation.pptx',
     ),
   ];
 
@@ -131,7 +155,7 @@ class _IndustrialPharmacyNotesCard extends StatelessWidget {
             ),
             const SizedBox(height: 18),
             Text(
-              'Industrial Pharmacy I & II: Unit-Wise Notes',
+              'Industrial Pharmacy I & II: Unit Notes and Presentations',
               style: Theme.of(context)
                   .textTheme
                   .titleLarge
@@ -147,7 +171,7 @@ class _IndustrialPharmacyNotesCard extends StatelessWidget {
             ),
             const SizedBox(height: 10),
             Text(
-              'Four unit files covering preformulation, tablets and liquid orals, pilot plant scale-up, and technology transfer.',
+              'Five Word note files and five slide decks covering preformulation, tablets and liquid orals, capsules, pilot plant scale-up, and technology transfer.',
               style: Theme.of(context).textTheme.bodyLarge,
             ),
             const SizedBox(height: 20),
@@ -266,3 +290,4 @@ class _Article {
   final String category;
   final String assetPath;
 }
+
