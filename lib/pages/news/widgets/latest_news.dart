@@ -89,6 +89,24 @@ class _LatestNewsState extends State<LatestNews> {
 
   static const _news = [
     _NewsItem(
+      slug: 'merry-christmas-2026',
+      title: 'Merry Christmas from Pharm.D Vault Organization',
+      category: 'Celebration',
+      date: '25 December 2026',
+      description:
+          'Wishing our students, educators, researchers, pharmacists, healthcare professionals and their families a peaceful and joyful Christmas. May this season bring good health, kindness, hope and happiness to every home. Merry Christmas from the Pharm.D Vault family!',
+      icon: Icons.card_giftcard,
+    ),
+    _NewsItem(
+      slug: 'happy-new-year-2027',
+      title: 'Happy New Year 2027 – Advance Wishes',
+      category: 'Celebration',
+      date: '25 December 2026',
+      description:
+          'As we welcome 2027, Pharm.D Vault Organization extends warm wishes to our global community. May the coming year inspire new discoveries, meaningful learning, professional growth and healthier communities. Together, let us continue to Educate, Research, Innovate and Serve. Wishing everyone a happy, healthy and successful New Year!',
+      icon: Icons.celebration_outlined,
+    ),
+    _NewsItem(
       slug: 'neuro-rush-launch',
       title: 'Meet Neuro Rush: Think Before Time Dies',
       category: 'New Game',
