@@ -115,6 +115,7 @@ class _VaultAssistantState extends State<VaultAssistant> {
                             spacing: 6,
                             runSpacing: 6,
                             children: [
+                              _reply('BatchPrint', 'Select multiple PDF files, arrange the order, and print them in a single job. The files stay in your browser. Tap Open BatchPrint below.'),
                               _reply('Neuro Rush', 'Play eight fast challenges in memory, focus, logic and reflexes. Free, no login required. Scores describe gameplay, not medical assessments. Tap Play Neuro Rush below.'),
                               _reply(
                                 'Is anatomy free?',
@@ -139,6 +140,7 @@ class _VaultAssistantState extends State<VaultAssistant> {
                             ],
                           ),
                           const Divider(height: 26),
+                          _link('Open BatchPrint', 'https://pharmdvault.org/batch-print/'),
                           _link('Play Neuro Rush', 'https://pharmdvault.org/neuro-rush/'),
                           _link(
                             'Open anatomy course',

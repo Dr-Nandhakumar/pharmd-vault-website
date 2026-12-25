@@ -64,6 +64,8 @@ jobs:
           PY
       - name: Add Neuro Rush to website
         run: cp -R neuro-rush/build/web build/web/neuro-rush
+      - name: Add BatchPrint to website
+        run: cp -R batch-print build/web/batch-print
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload website

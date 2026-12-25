@@ -1,4 +1,5 @@
 import '../publications/widgets/neuro_rush_card.dart';
+import '../publications/widgets/batch_print_card.dart';
 import 'package:flutter/material.dart';
 
 import '../../core/constants/app_colors.dart';
@@ -25,6 +26,7 @@ class HomePage extends StatelessWidget {
         children: const [
             HeroSection(),
             NeuroRushCard(),
+            BatchPrintCard(),
 
             AboutSection(),
 
