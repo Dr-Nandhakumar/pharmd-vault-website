@@ -18,6 +18,7 @@ import 'widgets/hap_course_card.dart';
 import 'widgets/slides_studio_card.dart';
 import 'widgets/research_escape_card.dart';
 import 'widgets/rx_detective_card.dart';
+import 'widgets/game_dashboard.dart';
 import 'widgets/neuro_rush_card.dart';
 import 'widgets/batch_print_card.dart';
 import 'widgets/animation_studio_card.dart';
@@ -39,6 +40,7 @@ class PublicationsPage extends StatelessWidget {
           children: [
             // Hero
             PublicationsHero(),
+            GameDashboard(),
 
             // Featured Publications
             FeaturedPublications(),
