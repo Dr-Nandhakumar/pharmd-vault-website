@@ -66,6 +66,8 @@ jobs:
         run: cp -R neuro-rush/build/web build/web/neuro-rush
       - name: Add BatchPrint to website
         run: cp -R batch-print build/web/batch-print
+      - name: Add Rx Detective to website
+        run: cp -R rx-detective build/web/rx-detective
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload website
