@@ -116,6 +116,8 @@ class _VaultAssistantState extends State<VaultAssistant> {
                             runSpacing: 6,
                             children: [
                               _reply('BatchPrint', 'Select multiple PDF files, arrange the order, and print them in a single job. The files stay in your browser. Tap Open BatchPrint below.'),
+                              _reply('Research Escape Room', 'Explore seven fictional investigations with 35 challenges. Tap Enter Escape Room below. Educational simulation only.'),
+                              _reply('Rx Detective', 'Investigate 36 fictional prescription safety cases, review explanations and practice again. Tap Play Rx Detective below. Educational simulation only.'),
                               _reply('Neuro Rush', 'Play eight fast challenges in memory, focus, logic and reflexes. Free, no login required. Scores describe gameplay, not medical assessments. Tap Play Neuro Rush below.'),
                               _reply(
                                 'Is anatomy free?',
@@ -142,6 +144,8 @@ class _VaultAssistantState extends State<VaultAssistant> {
                           const Divider(height: 26),
                           _link('Open BatchPrint', 'https://pharmdvault.org/batch-print/'),
                           _link('Play Neuro Rush', 'https://pharmdvault.org/neuro-rush/'),
+                          _link('Enter Escape Room', 'https://pharmdvault.org/research-escape/'),
+                          _link('Play Rx Detective', 'https://pharmdvault.org/rx-detective/'),
                           _link(
                             'Open anatomy course',
                             'https://pharmdvault.org/hap/',
