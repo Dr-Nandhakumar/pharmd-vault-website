@@ -1,4 +1,5 @@
 import '../publications/widgets/neuro_rush_card.dart';
+import '../publications/widgets/rx_detective_card.dart';
 import '../publications/widgets/batch_print_card.dart';
 import 'package:flutter/material.dart';
 
@@ -25,6 +26,7 @@ class HomePage extends StatelessWidget {
       body: ListView(
         children: const [
             HeroSection(),
+            RxDetectiveCard(),
             NeuroRushCard(),
             BatchPrintCard(),
 
